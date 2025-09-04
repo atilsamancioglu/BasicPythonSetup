@@ -19,12 +19,12 @@ def run_program():
         model="gpt-4.1",
         messages=[
             {"role": "system", "content": "You are a helpful assistant."},
-            {"role": "user", "content": "Merhaba! Bana kısa bir Python şakası yapar mısın?"}
+            {"role": "user", "content": "Merhaba! Bana kısa bir yazılımcı şakası yapar mısın?"}
         ]
     )
 
     # Yanıtı yazdır
-    print(response.choices[0].message["content"])
+    print(response.choices[0].message.content)
 
 
 if __name__ == "__main__":
